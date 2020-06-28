@@ -15,20 +15,20 @@ Prije svega korisnik mora unijeti svoje korisničko ime i lozinu kako bi se prij
 Slika prikazuje glavni izbornik koji se otvara nakon uspješne prijave u aplikaciju. Klikom na gumb "Igrači" otvara se nova forma koja je vezana za sve igrače kluba. Klikom na gumb "Korisnici" otvara se nova forma koja je vezana za sve korisnike aplikacije. Klikom na gumb "Treninzi" otvara se nova forma koja prikazuje sve termine treninga kluba. Klikom na gumb "Utakmice" otvara se nova forma koja prikazuje sve termine utakmica kluba. Klikom na gumb "Statistika" otvara se nova forma koja prikazuje statistiku pojedine utakmice i pojedinih igrača. Klikom na gumb "Aktivnosti" otvara se nova forma gdje je vidljiv popis održanih treninga i popis članarina. U nastavku će navedene funkcionalnosti biti detaljnije objašnjene. 
 
 ## Popis korisnika
-![](https://raw.githubusercontent.com/foivz/r19008/master/dokumentacija/Korisnik%20prikaz.JPG?token=AI3YTISTJ35SYXRH6I5RLO25DEN5O)
+![](https://github.com/agrgosevic/DimeApp/blob/master/dokumentacija/Korisnik%20prikaz.JPG?raw=true)
 Na zaslonu korisnici nalazi se kompletan popis korisnika s njihovim podacima. Korisnik ima tri opcije na ovom prozoru. Može dodati novog korisnika klikom na gumb „Dodaj korisnika“. Klikom na „Uredi korisnika“ otvara se prozor na kojem se određeni podaci mogu izmijeniti. Moguće je obrisati bilo kojeg korisnika klikom na „Obriši korisnika“.
 
 ### Dodavanje korisnika
-![](https://raw.githubusercontent.com/foivz/r19008/master/dokumentacija/Korisnik%20Dodaj.JPG?token=AI3YTIQZNKA6WNIXEZ3MYYK5DEN5E)
+![](https://github.com/agrgosevic/DimeApp/blob/master/dokumentacija/Korisnik%20Dodaj.JPG?raw=true)
 
 Na prozoru za dodavanje i uređivanje korisnika upisuju se podaci o korisniku. Ime, prezime, e-mail, korisničko ime i lozinka te se odabire uloga u padajućem izborniku koji sadrži sve moguće uloge. Podaci se spremaju klikom na gumb „Spremi“.
 
 ## Popis igrača
-![](https://raw.githubusercontent.com/foivz/r19008/master/dokumentacija/Igra%C4%8D%20prikaz.JPG?token=AI3YTIWKNNSZFJC7OWCWTMK5DEN5W)
+![](https://github.com/agrgosevic/DimeApp/blob/master/dokumentacija/Igra%C4%8D%20prikaz.JPG?raw=true)
 Na zaslonu igrači nalazi se kompletan popis igrača s njihovim podacima. Korisnik ima tri opcije na ovom prozoru. Može dodati novog igrača klikom na gumb „Dodaj igrača“. Klikom na „Uredi igrača“ otvara se prozor na kojem se određeni podaci mogu izmijeniti. Moguće je obrisati bilo kojeg igrača klikom na „Obriši igrača“.
 
 ### Dodavanje igrača
-![](https://raw.githubusercontent.com/foivz/r19008/master/dokumentacija/Igra%C4%8D%20dodaj.JPG?token=AI3YTIUIVP7H4BMDPLIHUVC5DEN54)
+![](https://github.com/agrgosevic/DimeApp/blob/master/dokumentacija/Igra%C4%8D%20dodaj.JPG?raw=true)
 
 Na prozoru za dodavanje i uređivanje igrača upisuju se podaci o igraču. Ime, prezime, datum rođenja, visina, težina, i broj igrača. Podaci se spremaju klikom na gumb „Spremi“.
 
@@ -65,14 +65,14 @@ Slika prikazuje formu koja služi za izmijenu podataka već postojeće utakmice.
 ## Upravljanje statistikom
 
 ### Popis odigranih utakmica
-![](https://raw.githubusercontent.com/foivz/r19008/master/dokumentacija/Popis%20odigranih%20utakmica.PNG?token=AI3YS7RBMJOZLXWZOGESU725DFBF6)
+![](https://github.com/agrgosevic/DimeApp/blob/master/dokumentacija/Popis%20odigranih%20utakmica.PNG?raw=true)
 
 Za prikaz statistike određene utakmice korisnik najprije odabire utakmicu sa popisa odigranih utakmica zatim klikne na gumb "Odaberi". Nakon klika na gumb "Odaberi" otvara se novi prozor sa pregledom statistike odabrane utakmice.
 
 Za izlaz iz upravljanja statistikama i povratak nazad u glavni izbornik treba kliknuti na "X" u gornjem desnom kutu prozora.
 
 ### Pregled statistike odabrane utakmice
-![](https://raw.githubusercontent.com/foivz/r19008/master/dokumentacija/Statistika%20odabrane%20utakmice.PNG?token=AI3YS7VKIJJJO3TJGZUT5WK5DFBJ6)
+![](https://github.com/agrgosevic/DimeApp/blob/master/dokumentacija/Statistika%20odabrane%20utakmice.PNG?raw=true)
 
 U gornjem lijevom kutu je osnovna statistika i informacije sa odabrane utakmice, dok je na desnom dijelu prozora statistika odabranog igrača sa popisa aktivnih igrača na odabranoj utakmici. Za promjenu prikaza statistike igrača korisnik odabire drugog igrača sa popisa te se statistika sa desne strane automatski osvježava.
 
@@ -86,7 +86,7 @@ Legenda statistike:
 Za povratak nazad na popis odigranih utakmica treba kliknuti na "X" u gornjem desnom kutu prozora.
 
 ### Dodavanje i izmjenjivanje statistike igrača
-![](https://raw.githubusercontent.com/foivz/r19008/master/dokumentacija/Dodaj-izmjeni%20statistiku%20igraca.PNG?token=AI3YS7R2OPSLHFFLLEEANXC5DFBLC)
+![](https://github.com/agrgosevic/DimeApp/blob/master/dokumentacija/Dodaj-izmjeni%20statistiku%20igraca.PNG?raw=true)
 
 Ako korisnik dodaje novog igrača treba ga prvo izabrati iz padajućeg izbornika te popuniti sva polja vezana za statistiku igrača te stisnuti na gumb "Spremi" da bi se statistika spremila.
 
@@ -97,7 +97,7 @@ Za povratak nazad na prikaz statistika treba kliknuti na "X" u gornjem desnom ku
 ## Upravljanje aktivnostima
 
 ### Popis održanih treninga i mjesečnih članarina
-![](https://raw.githubusercontent.com/foivz/r19008/master/dokumentacija/Popis%20aktivnosti.PNG?token=AI3YS7QDOAPDYNBGVIKPVH25DFBL6)
+![](https://github.com/agrgosevic/DimeApp/blob/master/dokumentacija/Popis%20aktivnosti.PNG?raw=true)
 
 Na lijevoj strani prozora moguć je uvid u popis održanih treninga dok je na desnoj strani uvid u mjesečne članarine. Crveno obojane članarine su one članarine koje još uvijek sadrže dužnike za platiti dok su zeleno obojane članarine one članarine koje su u cijelosti plaćene. Bijelo obojanje članarine su one koje još ne sadrže igrače na svojim popisima.
 
@@ -108,7 +108,7 @@ Za dodavanje novih članarina u popis članarina korisnik mora kliknuti na gumb 
 Za povratak nazad na glavni izbornik treba kliknuti na "X" u gornjem desnom kutu prozora.
 
 ### Upravljanje evidencijom odabranog treninga
-![](https://raw.githubusercontent.com/foivz/r19008/master/dokumentacija/Evidencija%20prisustva.PNG?token=AI3YS7WPHNXRYLANQUYQBG25DFBNG)
+![](https://github.com/agrgosevic/DimeApp/blob/master/dokumentacija/Evidencija%20prisustva.PNG?raw=true)
 
 Za izmjenu prisustva pojedinog igrača na treningu korisnik prvo odabire igrača s popisa te odabire jednu od dviju opcija: "Prisutan" ili "Odsutan" te mora stisnuti na gumb "Spremi" kako bi se informacija spremila.
 
@@ -119,7 +119,7 @@ Za brisanje igrača sa evidencije korisnik prvo odabire igrača sa popisa te mor
 Za povratak nazad na popis aktivnosti treba kliknuti na "X" u gornjem desnom kutu prozora.
 
 ### Upravljanje evidencijom stanja odabrane članarine za pojedine igrače
-![](https://raw.githubusercontent.com/foivz/r19008/master/dokumentacija/Evidencija%20stanja%20clanarina.PNG?token=AI3YS7WJHZWUBHHB5ZIBYWC5DFBN4)
+![](https://github.com/agrgosevic/DimeApp/blob/master/dokumentacija/Evidencija%20stanja%20clanarina.PNG?raw=true)
 
 Za izmjenu stanja članarine pojedinog igrača s popisa korisnik prvo odabire igrača s popisa te odabire jednu od dviju opcija: "Plaćeno" ili "Nije plaćeno" te mora stisnuti na gumb "Spremi" kako bi se informacija spremila.
 
@@ -130,12 +130,10 @@ Za brisanje igrača sa evidencije korisnik prvo odabire igrača sa popisa te mor
 Za povratak nazad na popis aktivnosti treba kliknuti na "X" u gornjem desnom kutu prozora.
 
 ### Dodavanje i izmjenjivanje članarina
-![](https://raw.githubusercontent.com/foivz/r19008/master/dokumentacija/Dodaj-izmjeni%20clanarinu.PNG?token=AI3YS7URDQOCDFPKCA6VNAK5DFBOK)
+![](https://github.com/agrgosevic/DimeApp/blob/master/dokumentacija/Dodaj-izmjeni%20clanarinu.PNG?raw=true)
 
 Ako korisnik dodaje novu članarinu najprije mora ispuniti sva polja te stisnuti na gumb "Spremi" da bi se članarina spremila.
 
 Ako korisnik izmjenjuje rok uplate članarine jednostavno samo mora izmjeniti datum roka te stisnuti na gumb "Spremi" da bi se članarina spremila.
 
 Za povratak nazad na popis aktivnosti treba kliknuti na "X" u gornjem desnom kutu prozora.
-
-
