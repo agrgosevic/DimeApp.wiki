@@ -5,7 +5,7 @@ Aplikacija "Dime" namijenjena je kao programska potpora upravljanju košarkaško
 
 # Izgled aplikacije
 ## Prijava
-![](https://raw.githubusercontent.com/foivz/r19008/master/dokumentacija/Prijava.JPG?token=AI3YTIUUBTSQGLJM3WBC4I25DEN4E)
+![](https://github.com/agrgosevic/DimeApp/blob/master/dokumentacija/Prijava.JPG?raw=true)
 
 Prije svega korisnik mora unijeti svoje korisničko ime i lozinu kako bi se prijavio i počeo rad u aplikaciji. Ukoliko korisnik nema svoj račun, drugi korisnik ga može registrirati. Nakon što se unesu podaci za prijavu prelazi se na glavni izbornik.
 
